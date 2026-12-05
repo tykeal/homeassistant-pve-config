@@ -55,7 +55,7 @@ jobs:
       # triggers.
       - name: 'Run aislop scan'
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/aislop-scan-action@293cd6e5dbb9d9848912c658a999ec04ca0043da  # v0.3.3
+        uses: lfreleng-actions/aislop-scan-action@3082e4a4dc58dce81d283b7fe28bccea0a02dd2f  # v0.7.0
         with:
           scan-mode: 'full'
           upload-sarif: 'true'
