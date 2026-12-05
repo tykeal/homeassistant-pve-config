@@ -466,7 +466,7 @@ jobs:
       # locks the asset list.
       - name: 'Attach artefacts to release'
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/release-assets-action@d7b650fbf8fbca7a436f75ddada3d4cdbd36a802  # v0.1.4
+        uses: lfreleng-actions/release-assets-action@93cdb55d4a7894b806288b12d9df384976b28c62  # v0.1.7
         with:
           asset_paths: '["release-assets/**"]'
           release_tag: "${{ needs.tag-validate.outputs.tag }}"
